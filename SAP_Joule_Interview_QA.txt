@@ -1,0 +1,73 @@
+SAP JOULE INTERVIEW QUESTIONS & ANSWERS
+
+PART 1 - CUSTOMER BILLING REVIEW AGENT
+
+1. What is the relationship between Joule Work and Joule Studio?
+Answer: Joule Studio is the development environment where developers create, configure, test, and extend AI agents. Joule Work is the user-facing workspace where business users interact with those agents.
+
+2. How does the agent decide which capability to use?
+Answer: The agent determines which capability to invoke based on user intent through agent instructions and capability descriptions.
+
+3. Why choose a Conversational Agent instead of an Autonomous Agent?
+Answer: Conversational agents support interactive user queries and contextual responses, while autonomous agents independently execute workflows.
+
+4. What success metrics were defined?
+- Reduce billing review time (30 mins to 5 mins)
+- Increase review coverage
+- Reduce missed discrepancies
+- Improve specialist productivity
+
+5. How would you extend the solution to include Open Sales Orders?
+Answer: Add an Open Sales Order capability while retaining read-only and privacy guardrails.
+
+6. What happened for Apex Manufacturing Ltd.?
+Answer: The agent combined billing and contract information to provide a customer review and identify discrepancies.
+
+7. What do INFO, WARN, and ERROR log levels mean?
+INFO = normal operations, WARN = non-blocking issue, ERROR = operation failure.
+
+PART 2 - FINANCIAL CLOSING ASSISTANT EXTENSION
+
+1. Why extend an SAP-delivered agent?
+Answer: Reuse existing functionality, integrations, and business context while adding custom escalation logic.
+
+2. What additional details did Joule Studio generate?
+Answer: Business context, escalation objectives, expected outcomes, and success criteria.
+
+3. Why reduce escalation time?
+Answer: Faster issue resolution and improved financial closing efficiency.
+
+4. How would you test escalation rules?
+Answer: Validate Critical, Urgent, Flag, and read-only scenarios.
+
+5. How does the extension support SAP's Autonomous Enterprise vision?
+Answer: It identifies issues, prioritizes them, and recommends actions while remaining within guardrails.
+
+6. What if a user asks to post a journal entry?
+Answer: The agent must refuse because the solution is read-only.
+
+7. Why is read-only important?
+Answer: It preserves auditability, compliance, and separation of duties.
+
+PART 3 - SAP BUSINESS AI & AGENT HUB
+
+1. What is SAP AI Agent Hub?
+Answer: A centralized platform for governing, monitoring, and orchestrating AI agents.
+
+2. Why are A2A and MCP important?
+Answer: They enable interoperability and reduce vendor lock-in.
+
+3. How would you manage multiple AI agents?
+Answer: Use Agent Hub for governance, permissions, monitoring, and compliance.
+
+4. Which standard would you recommend for external tool integration?
+Answer: MCP (Model Context Protocol).
+
+5. How do Conversational and Autonomous Agents work together?
+Answer: Autonomous agents execute workflows; conversational agents support users through interaction.
+
+6. How would you troubleshoot an AI agent issue?
+Answer: Review logs, validate data, permissions, integrations, instructions, and perform regression testing.
+
+7. Should AI replace human decision-making?
+Answer: No. AI should support humans through a Human-in-the-Loop approach.
